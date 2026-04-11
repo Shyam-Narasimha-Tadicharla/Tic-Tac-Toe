@@ -2,7 +2,7 @@
 
 A classic two-player Tic-Tac-Toe game built with HTML, CSS, and vanilla JavaScript. Players alternate between X and O on a 3×3 grid, with automatic win detection, draw detection, and a reset option to start a new round.
 
-🔗 **Live Demo**: [Play it here](https://your-deployment-link.com)
+🔗 **Live Demo**: [Play it here](https://shyam-narasimha-tadicharla.github.io/tic-tac-toe/)
 
 ## Preview
 
@@ -36,7 +36,7 @@ A classic two-player Tic-Tac-Toe game built with HTML, CSS, and vanilla JavaScri
 ## Getting Started
 
 ### Option 1 — Play Live
-Visit: [Link](https://your-deployment-link.com)
+Visit: [Link](https://shyam-narasimha-tadicharla.github.io/tic-tac-toe/)
 
 ### Option 2 — Run Locally
 
