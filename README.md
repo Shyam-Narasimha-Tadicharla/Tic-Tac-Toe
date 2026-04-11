@@ -60,8 +60,9 @@ No dependencies, no installations — just open and play.
 ```
 tic-tac-toe/
 ├── index.html      # Game board and layout
-├── style.css       # Board styling and animations
-├── script.js       # Game logic — turns, win detection, reset
+├── index.css       # Board styling and animations
+├── index.js        # Game logic — turns, win detection, reset
+├── background_image.jpg  
 └── README.md
 ```
 
